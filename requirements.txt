@@ -1,0 +1,7 @@
+requests
+fpdf2
+PyPDF2
+python-docx
+python-nmap
+python-whois
+shodan
