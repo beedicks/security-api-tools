@@ -1,5 +1,7 @@
 # Security API Tools
 
+[![Python checks](https://github.com/beedicks/security-api-tools/actions/workflows/python-check.yml/badge.svg)](https://github.com/beedicks/security-api-tools/actions/workflows/python-check.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Five Python tools for everyday security checks. They use public threat-intelligence APIs and turn the results into reports someone can act on.
 
 | Tool | What it does | Output |
